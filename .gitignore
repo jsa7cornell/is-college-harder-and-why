@@ -1,0 +1,16 @@
+# Generated artifacts — reproducible from scripts
+education_cohort.db
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+.AppleDouble
+
+# Editor
+.idea/
+.vscode/
+*.swp
+
+# Claude Code session config
+.claude/
